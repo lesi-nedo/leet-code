@@ -1,8 +1,8 @@
-# LeetCode Solutions in C++
+# LeetCode Solutions 
 
 Welcome! 👋
 
-This repository contains my personal solutions to various LeetCode problems, all implemented in C++. The goal is to practice, learn, and improve my problem-solving and coding skills, while keeping the code clean and well-organized.
+This repository contains my personal solutions to various LeetCode problems, all implemented in C++/Rust. The goal is to practice, learn, and improve my problem-solving and coding skills, while keeping the code clean and well-organized.
 
 ## Structure
 
@@ -32,11 +32,12 @@ This repository contains my personal solutions to various LeetCode problems, all
    ./top_interview_150/merge_arr
    ```
 
-## Why C++?
+## Why C++/Rust?
 
 - C++ is widely used in competitive programming and technical interviews.
+- Rust is gaining popularity for its safety and performance.
 - It offers fine control over performance and memory.
-- Practicing in C++ helps reinforce understanding of algorithms and data structures.
+- Practicing in C++/Rust helps reinforce understanding of algorithms and data structures.
 
 ## Notes
 

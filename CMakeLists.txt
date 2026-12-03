@@ -9,6 +9,7 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 
 message(STATUS "CMAKE_BINARY_DIR is: ${CMAKE_BINARY_DIR}")
 
+add_executable(2311_long_bin_subseq_less_than_e_to_k daily_q/2311.\ Longest\ Binary\ Subsequence\ Less\ Than\ or\ Equal\ to\ K.cpp)
 add_executable(2200_find_all_k_dst_ind_arr daily_q/2200.\ Find\ All\ K-Distant\ Indices\ in\ an\ Array.cpp)
 add_executable(2081_sum_k_mirr_nums daily_q/2081.\ Sum\ of\ k-Mirror\ Numbers.cpp)
 add_executable(3085_min_del_mak_str_k_spec daily_q/3085.\ Minimum\ Deletions\ to\ Make\ String\ K-Special.cpp)
